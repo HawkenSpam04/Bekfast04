@@ -1,4 +1,4 @@
-# HI STUDIOS
+# DRAAAGYN STUDIOS
 
 The hi-studios.org site: plain HTML, CSS and JavaScript, no framework.
 
