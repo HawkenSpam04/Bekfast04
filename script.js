@@ -1,6 +1,6 @@
 'use strict';
 
-/* The galleries are their own pages (portraits/, sports/, ...), written
+/* The galleries are their own pages (portraits/, engagements/, ...), written
    by tools/build.py from tools/galleries.json. Photo tiles on any page
    open in the viewer below. */
 

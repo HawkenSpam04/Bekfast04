@@ -11,20 +11,10 @@
       ]
     },
     {
-      "slug": "automotive",
-      "title": "Automotive",
-      "text": "Cars on location, lit to show off the paint and the lines.",
-      "photos": [
-        "bmw-front.jpg"
-      ]
-    },
-    {
       "slug": "aviation",
       "title": "Aviation",
       "text": "Planes on the ramp, detailing in action and portraits with the aircraft.",
       "photos": [
-        "taxiway-sign.jpg",
-        "walk-sign.jpg",
         "window-wipe.jpg",
         "wing-windshield.jpg",
         "canopy-wipe.jpg",
@@ -114,28 +104,6 @@
         "front-print-walk.jpg",
         "back-print-closeup.jpg",
         "front-print-detail.jpg"
-      ]
-    },
-    {
-      "slug": "sports",
-      "title": "Sports",
-      "text": "Games from the sideline under the lights, plus player portraits.",
-      "photos": [
-        "qb-run-color.jpg",
-        "number-2-back.jpg",
-        "line-of-scrimmage.jpg",
-        "number-14.jpg",
-        "number-24.jpg",
-        "number-13-run.jpg",
-        "team-line.jpg",
-        "three-under-lights.jpg",
-        "qb-run-bw.jpg",
-        "ball-carrier.jpg",
-        "qb-scramble.jpg",
-        "number-21-back.jpg",
-        "walk-to-line.jpg",
-        "collage-trio.jpg",
-        "collage-throw.jpg"
       ]
     }
   ]
