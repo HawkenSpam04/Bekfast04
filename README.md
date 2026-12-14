@@ -1,9 +1,9 @@
-# DRAAAGYN STUDIOS
+# DRAAGYN STUDIOS
 
-The hi-studios.org site: plain HTML, CSS and JavaScript, no framework.
+The draagynstudios.org site: plain HTML, CSS and JavaScript, no framework.
 
 - `index.html`, `about/`, `book/`: the hand-written pages
-- `portraits/`, `sports/`, ...: one page per gallery, generated
+- `portraits/`, `engagements/`, ...: one page per gallery, generated
 - `photos/`: the original photos, by category
 - `img/`: web-size WebP copies of the photos (800px and 1600px), generated
 - `tools/galleries.json`: which photos each gallery shows, in order

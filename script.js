@@ -1,6 +1,6 @@
 'use strict';
 
-/* The galleries are their own pages (portraits/, sports/, ...), written
+/* The galleries are their own pages (portraits/, engagements/, ...), written
    by tools/build.py from tools/galleries.json. Photo tiles on any page
    open in the viewer below. */
 
@@ -196,7 +196,7 @@ const menu = document.querySelector('.menu');
 const menuToggle = document.querySelector('.menu-toggle');
 const headerSocials = document.querySelector('.site-header .socials');
 
-menu.querySelector('.menu__bottom').append(headerSocials.cloneNode(true));
+if (headerSocials) menu.querySelector('.menu__bottom').append(headerSocials.cloneNode(true));
 
 menuToggle.addEventListener('click', () => {
   menu.showModal();
