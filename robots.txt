@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hi-studios.org/sitemap.xml
+Sitemap: https://draaagynstudios.org/sitemap.xml
