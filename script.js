@@ -265,7 +265,7 @@ if (matchMedia('(hover: hover)').matches) {
 }
 
 /* Fade images in as they load, and reveal sections on scroll */
-for (const img of document.querySelectorAll('.tile img, .category img, .about__portrait')) {
+for (const img of document.querySelectorAll('.tile img, .category img, img.about__portrait')) {
   if (img.complete) continue;
   img.classList.add('fade');
   img.addEventListener('load', () => img.classList.add('is-loaded'), { once: true });
