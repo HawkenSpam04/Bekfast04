@@ -165,6 +165,7 @@ h1, h2, h3 {
 .topbar svg { flex: none; width: 13px; height: 13px; }
 .topbar__sep { width: 1px; height: 10px; background: var(--rule-dark); }
 .topbar__emails { display: flex; align-items: center; gap: 1.5rem; height: 100%; }
+.topbar__placeholder { display: inline-flex; align-items: center; gap: 0.45rem; height: 100%; color: var(--ink-soft); opacity: 0.7; }
 
 /* Header: sits over the hero, under the top bar */
 .site-header {
@@ -638,7 +639,8 @@ html.has-stuck .page-inner main { padding-top: var(--header-h, 0px); }
 
 .contact-card__list li + li { border-top: 1px solid rgba(255, 255, 255, 0.2); }
 
-.contact-card__list a {
+.contact-card__list a,
+.contact-card__list .contact-card__placeholder {
   display: flex;
   align-items: center;
   gap: 0.75rem;
@@ -650,6 +652,7 @@ html.has-stuck .page-inner main { padding-top: var(--header-h, 0px); }
   transition: opacity 200ms var(--ease);
 }
 .contact-card__list a:hover { opacity: 0.7; }
+.contact-card__list .contact-card__placeholder { opacity: 0.6; }
 .contact-card__list svg { flex: none; width: 18px; height: 18px; opacity: 0.7; }
 
 /* Selected work */
@@ -1090,7 +1093,8 @@ html.has-stuck .page-inner main { padding-top: var(--header-h, 0px); }
   :root { --topbar-h: 120px; }
   .topbar__emails { flex-wrap: wrap; align-content: center; row-gap: 0; height: 80px; }
   .topbar__emails > .topbar__sep { display: none; }
-  .topbar__emails > a { flex-basis: 100%; justify-content: center; height: 40px; }
+  .topbar__emails > a,
+  .topbar__emails > .topbar__placeholder { flex-basis: 100%; justify-content: center; height: 40px; }
   .hero__title { top: max(36%, 15.25rem); }
 }
 

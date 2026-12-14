@@ -196,7 +196,7 @@ const menu = document.querySelector('.menu');
 const menuToggle = document.querySelector('.menu-toggle');
 const headerSocials = document.querySelector('.site-header .socials');
 
-menu.querySelector('.menu__bottom').append(headerSocials.cloneNode(true));
+if (headerSocials) menu.querySelector('.menu__bottom').append(headerSocials.cloneNode(true));
 
 menuToggle.addEventListener('click', () => {
   menu.showModal();

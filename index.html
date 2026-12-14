@@ -18,12 +18,13 @@
   - Booking: "Book a shoot" opens the Book a shoot page, which embeds the
     Google Calendar booking page. Change availability, length or price
     in Google Calendar; nothing here needs editing.
-  - Contact: phone (518) 888-5992 and the emails ian@hi-studios.org and
-    huntur@hi-studios.org are in the bar at the top of every page, in the
+  - Contact: the phone (518) 888-5992 is in the bar at the top of every
+    page, in the
     "Contact us" card under "Our Portfolio" and in the card on the Book a
-    shoot page. The data block below lists the phone and Ian's email.
-    Change them all if any of them changes. The cards also link to an
-    Instagram message (ig.me/m/hi.studios.99).
+    shoot page, and in the data block below. The email and Instagram
+    spots are "coming soon" placeholders for now (search this file and
+    about/, book/ and tools/gallery-template.html for "coming soon" to
+    fill them in).
   - Photos: the originals live in the photos/ folder, sorted by category.
     The pages show smaller WebP copies from img/, which tools/build.py
     makes (python3 tools/build.py). The same command writes the gallery
@@ -64,10 +65,8 @@
         "name": "DRAAAGYN STUDIOS",
         "url": "https://draaagynstudios.org/",
         "description": "Photography and video by Huntur and Ian in New York’s 518 area.",
-        "email": "ian@hi-studios.org",
         "telephone": "+1-518-888-5992",
-        "image": "https://draaagynstudios.org/photos/about/draaagyn-studios.jpg",
-        "sameAs": ["https://www.instagram.com/hi.studios.99/"]
+        "image": "https://draaagynstudios.org/photos/about/draaagyn-studios.jpg"
       },
       {
         "@type": "WebSite",
@@ -96,27 +95,14 @@
     </a>
     <span class="topbar__sep" aria-hidden="true"></span>
     <span class="topbar__emails">
-      <a href="mailto:ian@hi-studios.org">
+      <span class="topbar__placeholder">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        <span class="visually-hidden">Email: </span>ian@hi-studios.org
-      </a>
-      <span class="topbar__sep" aria-hidden="true"></span>
-      <a href="mailto:huntur@hi-studios.org">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-        <span class="visually-hidden">Email: </span>huntur@hi-studios.org
-      </a>
+        Email coming soon
+      </span>
     </span>
   </div>
 
   <header class="site-header">
-    <ul class="socials" aria-label="Social links">
-      <li>
-        <a class="social-chip" href="https://www.instagram.com/hi.studios.99/" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
-        </a>
-      </li>
-    </ul>
-
     <!-- The homepage wordmark only shows in the sticky bar once the carousel
          scrolls away: on the carousel itself, the name is centered on the photos -->
     <div class="brand">
@@ -297,22 +283,16 @@
             </a>
           </li>
           <li>
-            <a href="mailto:ian@hi-studios.org">
+            <span class="contact-card__placeholder">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <span class="visually-hidden">Email: </span>ian@hi-studios.org
-            </a>
+              Email coming soon
+            </span>
           </li>
           <li>
-            <a href="mailto:huntur@hi-studios.org">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <span class="visually-hidden">Email: </span>huntur@hi-studios.org
-            </a>
-          </li>
-          <li>
-            <a href="https://ig.me/m/hi.studios.99">
+            <span class="contact-card__placeholder">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
-              Message us on Instagram
-            </a>
+              Instagram coming soon
+            </span>
           </li>
         </ul>
       </div>
@@ -358,13 +338,6 @@
   </main>
 
   <footer class="site-footer">
-    <ul class="socials socials--footer" aria-label="Social links">
-      <li>
-        <a href="https://www.instagram.com/hi.studios.99/" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
-        </a>
-      </li>
-    </ul>
     <p>© Copyright <span data-year>2026</span> | All rights reserved</p>
   </footer>
 
