@@ -1,6 +1,6 @@
-# DRAAAGYN STUDIOS
+# DRAAGYN STUDIOS
 
-The draaagynstudios.org site: plain HTML, CSS and JavaScript, no framework.
+The draagynstudios.org site: plain HTML, CSS and JavaScript, no framework.
 
 - `index.html`, `about/`, `book/`: the hand-written pages
 - `portraits/`, `engagements/`, ...: one page per gallery, generated
